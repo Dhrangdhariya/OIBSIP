@@ -1,37 +1,3 @@
-<<<<<<< HEAD
-# Calculator App
-
-A simple and responsive calculator built using HTML, CSS, and JavaScript. It performs basic mathematical operations through an easy-to-use interface.
-
-## Features
-
-- Addition, subtraction, multiplication, and division
-- Decimal number support
-- Clear (AC) and backspace functionality
-- Supports continuous calculations
-- Handles division by zero
-- Responsive layout for different screen sizes
-
-## Technologies Used
-
-- **HTML5** – Structure of the calculator
-- **CSS3** – Styling and button layout using CSS Grid
-- **JavaScript** – Calculator logic and button interactions
-
-## How to Run
-
-1. Download or extract the project files.
-2. Open the project folder.
-3. Open `index.html` in any modern web browser.
-4. The calculator is ready to use.
-
-## Project Purpose
-
-This project was created to practice basic web development concepts, including HTML structure, CSS styling, JavaScript functions, and event handling.
-=======
-# OIBSIP
-Internship
-
 # 🍕 Pizza Place
 
 A full-stack pizza ordering app with a custom pizza builder, real payments
@@ -265,4 +231,3 @@ the account that already exists.
 
 For the blow-by-blow of how this was built in stages, plus the specific
 things I verified versus couldn't verify along the way, see `DEVLOG.md`.
->>>>>>> 4ed63c3d62869076fda8648af89c6c00ca1a74b5
